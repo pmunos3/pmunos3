@@ -1,0 +1,129 @@
+<!-- ============================================================
+     HERO — animated Omega logo, typing banner, social badges
+     ============================================================ -->
+<div align="center">
+
+<img src="assets/logo.gif" alt="Omega23Gamma logo" height="180" />
+
+<br/>
+
+<a href="https://github.com/pmunos3">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=A78BFA&center=true&vCenter=true&random=false&width=640&lines=Hi%2C+I'm+Omega+%E2%80%94+Pete+Munos;Technical+expert+%26+AI+enthusiast;Problem-solver+%7C+Maker+%7C+Educator;Python+%E2%80%A2+C%2B%2B+%E2%80%A2+ESP32+%E2%80%A2+3D+Printing" alt="typing banner" />
+</a>
+
+<br/>
+
+[![Website](https://img.shields.io/badge/Website-omega23gamma.net-6D28D9?style=for-the-badge&logo=firefox&logoColor=white)](https://www.omega23gamma.net/)
+[![Twitch](https://img.shields.io/badge/Twitch-omega23gamma-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/omega23gamma)
+[![YouTube](https://img.shields.io/badge/YouTube-%40Omega23Gamma-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Omega23Gamma)
+[![X](https://img.shields.io/badge/X-%40ITHelp__NC-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ITHelp_NC)
+[![Email](https://img.shields.io/badge/Email-omega23gamma1-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omega23gamma1@gmail.com)
+
+<img src="https://komarev.com/ghpvc/?username=pmunos3&style=for-the-badge&color=6D28D9&label=Profile+Views" alt="profile views" />
+
+</div>
+
+<!-- ============================================================
+     ABOUT — IRL portrait floated right of the bio
+     ============================================================ -->
+
+<img align="right" width="220" src="assets/avatar.png" alt="Pete 'Omega' Munos" />
+
+## About Me
+
+I'm **Omega** (Pete Munos) — an IT professional, maker, and streamer working at the intersection of **AI/ML, embedded electronics, and STEM education**. I build things, break things on purpose, and teach what I learn.
+
+- Streaming 3D printing, coding, AI, and circuit-board design on [Twitch](https://www.twitch.tv/omega23gamma)
+- Running a self-hosted AI / inference lab across a small Linux fleet
+- Soldering iron hot, 3D printer calibrated, oscilloscope within arm's reach
+
+> *"Formal, methodical, and honest — but always curious."*
+
+<br clear="right"/>
+
+<!-- ============================================================
+     SECTION: Tech Stack — "Tech-Omega" badge
+     ============================================================ -->
+
+<div align="center">
+<img src="assets/badge-stack.png" alt="" height="140" />
+</div>
+
+## Tech Stack
+
+### Languages & AI
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![llama.cpp](https://img.shields.io/badge/llama.cpp-FF6F00?style=flat-square&logo=meta&logoColor=white)
+
+### Embedded & Hardware
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white)
+
+### Platforms & Tools
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![NVIDIA](https://img.shields.io/badge/NVIDIA-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
+
+<!-- ============================================================
+     SECTION: GitHub Stats
+     ============================================================ -->
+
+## GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=pmunos3&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pmunos3&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=pmunos3&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" />
+
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=pmunos3&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" />
+
+</div>
+
+<!-- ============================================================
+     SECTION: Contribution Snake — "Gamer-Omega" badge
+     ============================================================ -->
+
+<div align="center">
+<img src="assets/badge-brand.png" alt="" height="140" />
+</div>
+
+## Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pmunos3/pmunos3/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pmunos3/pmunos3/output/github-contribution-grid-snake.svg" />
+  <img alt="contribution snake eating my activity graph" src="https://raw.githubusercontent.com/pmunos3/pmunos3/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
+
+<!-- ============================================================
+     FOOTER — static logo echo + Twitch CTA
+     ============================================================ -->
+
+---
+
+<div align="center">
+
+<img src="assets/logo-static.png" alt="" height="56" />
+
+<br/>
+
+*Catch me live on [Twitch](https://www.twitch.tv/omega23gamma) — building, debugging, and occasionally breaking things on camera.*
+
+</div>
