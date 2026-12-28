@@ -79,16 +79,16 @@ I'm **Omega** (Pete Munos) — an IT professional, maker, and streamer working a
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=pmunos3&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pmunos3&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA" />
+<img height="165" src="https://github-readme-stats-rickstaa.vercel.app/api?username=pmunos3&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&cache_seconds=86400" />
+<img height="165" src="https://github-readme-stats-rickstaa.vercel.app/api/top-langs/?username=pmunos3&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&cache_seconds=86400" />
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=pmunos3&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" />
+<img src="https://streak-stats.demolab.com/?user=pmunos3&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA&cache_seconds=86400" />
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=pmunos3&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=pmunos3&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=A78BFA&line=A78BFA&point=A78BFA&area=true&area_color=6D28D9&cache_seconds=86400" />
 
 </div>
 
