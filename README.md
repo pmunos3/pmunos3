@@ -82,7 +82,7 @@ I'm **Omega** (Pete Munos) — an IT professional, maker, and streamer working a
 [![Followers](https://img.shields.io/github/followers/pmunos3?style=for-the-badge&color=6D28D9&logo=github&logoColor=white&label=Followers)](https://github.com/pmunos3?tab=followers)
 [![Stars](https://img.shields.io/github/stars/pmunos3?style=for-the-badge&color=A78BFA&logo=github&logoColor=white&label=Total%20Stars&affiliations=OWNER)](https://github.com/pmunos3?tab=repositories)
 [![Public Repos](https://img.shields.io/badge/dynamic/json?color=9146FF&label=Public%20Repos&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fpmunos3&style=for-the-badge&logo=github&logoColor=white)](https://github.com/pmunos3?tab=repositories)
-[![Years on GitHub](https://img.shields.io/github/created-at/pmunos3?style=for-the-badge&color=00C4CC&logo=github&logoColor=white&label=On%20GitHub%20Since)](https://github.com/pmunos3)
+[![On GitHub Since](https://img.shields.io/badge/dynamic/json?color=00C4CC&label=On%20GitHub%20Since&query=%24.created_at&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fpmunos3&style=for-the-badge&logo=github&logoColor=white)](https://github.com/pmunos3)
 
 <br/>
 
