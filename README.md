@@ -55,8 +55,10 @@ I'm **Omega** (Pete Munos) — an IT professional, maker, and streamer working a
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![llama.cpp](https://img.shields.io/badge/llama.cpp-FF6F00?style=flat-square&logo=meta&logoColor=white)
+![Hermes Agent](https://img.shields.io/badge/Hermes_Agent-6D28D9?style=flat-square&logoColor=white)
 
 ### Embedded & Hardware
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
