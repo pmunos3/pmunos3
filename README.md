@@ -82,6 +82,7 @@ I'm **Omega** (Pete Munos) — an IT professional, maker, and streamer working a
 [![OBS Studio](https://img.shields.io/badge/OBS_Studio-302E31?style=flat-square&logo=obsstudio&logoColor=white)](https://obsproject.com/)
 [![Twitch](https://img.shields.io/badge/Twitch-9146FF?style=flat-square&logo=twitch&logoColor=white)](https://www.twitch.tv/omega23gamma)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@Omega23Gamma)
+![Discord](https://img.shields.io/badge/Discord-omega23gamma-5865F2?style=flat-square&logo=discord&logoColor=white)
 
 <!-- ============================================================
      SECTION: GitHub Stats
