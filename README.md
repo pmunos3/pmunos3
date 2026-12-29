@@ -27,9 +27,9 @@
      ABOUT — IRL portrait floated right of the bio
      ============================================================ -->
 
-<img align="right" width="220" src="assets/avatar.png" alt="Pete 'Omega' Munos" />
-
 ## About Me
+
+<img align="right" width="220" src="assets/avatar.png" alt="Pete 'Omega' Munos" />
 
 I'm **Omega** (Pete Munos) — an IT professional, maker, and streamer working at the intersection of **AI/ML, embedded electronics, and STEM education**. I build things, break things on purpose, and teach what I learn.
 
