@@ -58,6 +58,9 @@ I'm **Omega** (Pete Munos) — an IT professional, maker, and streamer working a
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![llama.cpp](https://img.shields.io/badge/llama.cpp-FF6F00?style=flat-square&logo=meta&logoColor=white)
+![Qwen](https://img.shields.io/badge/Qwen-615CED?style=flat-square&logo=qwen&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=flat-square&logo=openai&logoColor=white)
 [<img src="assets/hermes-wing.svg" height="20" align="top" alt="" />](https://hermes-agent.nousresearch.com/) [![Hermes Agent](https://img.shields.io/badge/Hermes_Agent-6D28D9?style=flat-square&logoColor=white)](https://hermes-agent.nousresearch.com/)
 
 ### Embedded & Hardware
