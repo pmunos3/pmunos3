@@ -18,6 +18,7 @@
 [![YouTube](https://img.shields.io/badge/YouTube-%40Omega23Gamma-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Omega23Gamma)
 [![X](https://img.shields.io/badge/X-%40ITHelp__NC-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ITHelp_NC)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pete_Munos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pete-munos-a8204a18/)
+[![Reddit](https://img.shields.io/badge/Reddit-u%2Fpmunos3-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/pmunos3/)
 [![Email](https://img.shields.io/badge/Email-omega23gamma1-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omega23gamma1@gmail.com)
 
 <img src="https://komarev.com/ghpvc/?username=pmunos3&style=for-the-badge&color=6D28D9&label=Profile+Views" alt="profile views" />
