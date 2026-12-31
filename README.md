@@ -78,6 +78,7 @@ I'm **Omega** (Pete Munos) — an IT professional, maker, and streamer working a
 ### Platforms & Tools
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Omarchy](https://img.shields.io/badge/Omarchy_Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
+![SteamOS](https://img.shields.io/badge/SteamOS-171A21?style=flat-square&logo=steam&logoColor=white)
 ![CLI](https://img.shields.io/badge/CLI-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![Intel](https://img.shields.io/badge/Intel-0071C5?style=flat-square&logo=intel&logoColor=white)
 ![AMD](https://img.shields.io/badge/AMD-ED1C24?style=flat-square&logo=amd&logoColor=white)
