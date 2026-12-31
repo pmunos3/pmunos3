@@ -53,13 +53,15 @@ I'm **Omega** (Pete Munos) — an IT professional, maker, and streamer working a
 
 ## Tech Stack
 
-### Languages & AI
+### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 [![Blood](https://img.shields.io/badge/Blood-FF1739?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUxMiA0ODgpIHNjYWxlKDEuNSkgdHJhbnNsYXRlKC01MTIgLTUxMykiPjxwYXRoIGQ9Ik0gNDk0Ljc1IDMwNy4zNyBBIDIwLjAgMjAuMCAwIDAgMSA1MjkuMjUgMzA3LjM3IEwgNjQ4LjI0IDUwOS45OSBBIDE1OC4wIDE1OC4wIDAgMSAxIDM3NS43NiA1MDkuOTkgWiIgZmlsbD0iY3VycmVudENvbG9yIi8+PC9nPjwvc3ZnPgo=&logoColor=white)](https://blood-lang.org)
+
+### AI
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
@@ -77,14 +79,16 @@ I'm **Omega** (Pete Munos) — an IT professional, maker, and streamer working a
 ![Elegoo](https://img.shields.io/badge/Elegoo-FF6B35?style=flat-square&logoColor=white)
 ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white)
 
-### Platforms & Tools
+### Platforms
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Omarchy](https://img.shields.io/badge/Omarchy_Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
 [![SteamOS](https://img.shields.io/badge/SteamOS-171A21?style=flat-square&logo=steam&logoColor=white)](https://steamcommunity.com/groups/O23G)
-![CLI](https://img.shields.io/badge/CLI-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![Intel](https://img.shields.io/badge/Intel-0071C5?style=flat-square&logo=intel&logoColor=white)
 ![AMD](https://img.shields.io/badge/AMD-ED1C24?style=flat-square&logo=amd&logoColor=white)
 ![NVIDIA](https://img.shields.io/badge/NVIDIA-76B900?style=flat-square&logo=nvidia&logoColor=white)
+
+### Tools
+![CLI](https://img.shields.io/badge/CLI-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
@@ -93,6 +97,8 @@ I'm **Omega** (Pete Munos) — an IT professional, maker, and streamer working a
 [![OBS Studio](https://img.shields.io/badge/OBS_Studio-302E31?style=flat-square&logo=obsstudio&logoColor=white)](https://obsproject.com/)
 [![Twitch](https://img.shields.io/badge/Twitch-9146FF?style=flat-square&logo=twitch&logoColor=white)](https://www.twitch.tv/omega23gamma)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@Omega23Gamma)
+[![X](https://img.shields.io/badge/X-%40ITHelp__NC-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/ITHelp_NC)
+[![Reddit](https://img.shields.io/badge/Reddit-u%2Fpmunos3-FF4500?style=flat-square&logo=reddit&logoColor=white)](https://www.reddit.com/user/pmunos3/)
 ![Discord](https://img.shields.io/badge/Discord-omega23gamma-5865F2?style=flat-square&logo=discord&logoColor=white)
 
 <!-- ============================================================
