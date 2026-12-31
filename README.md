@@ -17,6 +17,7 @@
 [![Twitch](https://img.shields.io/badge/Twitch-omega23gamma-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/omega23gamma)
 [![YouTube](https://img.shields.io/badge/YouTube-%40Omega23Gamma-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Omega23Gamma)
 [![X](https://img.shields.io/badge/X-%40ITHelp__NC-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ITHelp_NC)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pete_Munos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pete-munos-a8204a18/)
 [![Email](https://img.shields.io/badge/Email-omega23gamma1-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omega23gamma1@gmail.com)
 
 <img src="https://komarev.com/ghpvc/?username=pmunos3&style=for-the-badge&color=6D28D9&label=Profile+Views" alt="profile views" />
@@ -78,7 +79,7 @@ I'm **Omega** (Pete Munos) — an IT professional, maker, and streamer working a
 ### Platforms & Tools
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Omarchy](https://img.shields.io/badge/Omarchy_Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
-![SteamOS](https://img.shields.io/badge/SteamOS-171A21?style=flat-square&logo=steam&logoColor=white)
+[![SteamOS](https://img.shields.io/badge/SteamOS-171A21?style=flat-square&logo=steam&logoColor=white)](https://steamcommunity.com/groups/O23G)
 ![CLI](https://img.shields.io/badge/CLI-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![Intel](https://img.shields.io/badge/Intel-0071C5?style=flat-square&logo=intel&logoColor=white)
 ![AMD](https://img.shields.io/badge/AMD-ED1C24?style=flat-square&logo=amd&logoColor=white)
