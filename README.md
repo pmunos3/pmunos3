@@ -57,7 +57,7 @@ I'm **Omega** (Pete Munos) — an IT professional, maker, and streamer working a
 ![Rust](https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-[![Blood](https://img.shields.io/badge/Blood-FF1739?style=flat-square&logoColor=white)](https://blood-lang.org)
+[![Blood](https://img.shields.io/badge/Blood-FF1739?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUxMiA0ODgpIHNjYWxlKDEuNSkgdHJhbnNsYXRlKC01MTIgLTUxMykiPjxwYXRoIGQ9Ik0gNDk0Ljc1IDMwNy4zNyBBIDIwLjAgMjAuMCAwIDAgMSA1MjkuMjUgMzA3LjM3IEwgNjQ4LjI0IDUwOS45OSBBIDE1OC4wIDE1OC4wIDAgMSAxIDM3NS43NiA1MDkuOTkgWiIgZmlsbD0iY3VycmVudENvbG9yIi8+PC9nPjwvc3ZnPgo=&logoColor=white)](https://blood-lang.org)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
